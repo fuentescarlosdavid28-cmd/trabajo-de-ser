@@ -14,3 +14,5 @@ Mi bitácora de habilidades para la etapa productiva. Cada misión es un commit 
 | #8 | Release 1.0 – Mi versión profesional | – | [VERSION-PROFESIONAL.md](VERSION-PROFESIONAL.md) |
 
 **Versión actual:** v1.0 · **Próximo paso:** la etapa productiva
+
+**Evidencias de los talleres:** [carpeta evidencias](evidencias/README.md)

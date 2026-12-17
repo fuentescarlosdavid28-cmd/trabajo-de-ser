@@ -28,3 +28,7 @@ En mi etapa productiva, cuando el equipo encuentre un error difícil (por ejempl
 5. **Documentar la solución.** Cuando lo resolvamos, dejaré escrito en el repositorio o en la tarea qué causó el error y cómo se corrigió.
 
 **Cómo se comprueba:** cada error importante que resuelva con el equipo queda con una descripción del problema, la causa y la solución en la tarea o en el commit que lo corrige.
+
+### Evidencias del taller
+
+Las fotos del tablero de puntajes, los dichos armados, las figuras y las respuestas por caso se guardan en la carpeta [evidencias/mision-5](evidencias/mision-5). Ver el estado de cada una en [evidencias/README.md](evidencias/README.md).
